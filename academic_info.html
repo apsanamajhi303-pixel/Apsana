@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Information Form</title>
+</head>
+<body>
+
+    <form>
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label for="search-course">Search Course:</label>
+            <input type="search" id="search-course" name="search-course">
+            <br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age">
+            <br><br>
+
+            <label for="select-course">Select Course:</label>
+            <select id="select-course" name="select-course">
+                <option value="">-- Select Course --</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="js">JavaScript</option>
+            </select>
+            <br><br>
+
+            <label for="html-level">HTML Knowledge Level:</label>
+            <input type="range" id="html-level" name="html-level" min="0" max="100" value="50">
+            <br><br>
+
+            <label for="fav-color">Favorite Color: 🎨</label>
+            <input type="color" id="fav-color" name="fav-color" value="#000000">
+            <br><br>
+
+            <label for="class-time">Preferred Class Time:</label>
+            <input type="time" id="class-time" name="class-time">
+            <br><br>
+
+            <label for="admission-datetime">Admission Date and Time:</label>
+            <input type="datetime-local" id="admission-datetime" name="admission-datetime">
+            <br><br>
+
+            <label for="grad-month">Graduation Month:</label>
+            <input type="month" id="grad-month" name="grad-month">
+            <br><br>
+
+            <label for="pref-week">Preferred Week:</label>
+            <input type="week" id="pref-week" name="pref-week">
+        </fieldset>
+    </form>
+
+</body>
+</html>
